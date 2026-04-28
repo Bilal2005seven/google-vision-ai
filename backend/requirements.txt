@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+aiofiles
+
+numpy
+pandas
+scikit-learn
+
+fairlearn
+aif360
+pytest
+
